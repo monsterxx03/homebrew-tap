@@ -1,25 +1,25 @@
 class Linko < Formula
   desc "A CLI tool for something"
   homepage "https://github.com/monsterxx03/linko"
-  version "v0.6.0"
+  version "v0.7.0"
 
   on_macos do
     if Hardware::CPU.arch == :arm64
-      url "https://github.com/monsterxx03/linko/releases/download/v0.6.0/linko-darwin-arm64"
-      sha256 "3f4c00bd510f42cd57d80e547b199b78a9b9f5e92845ba318bbca6757541debc"
+      url "https://github.com/monsterxx03/linko/releases/download/v0.7.0/linko-darwin-arm64"
+      sha256 "0069a6df32df5db292f86fb70494e269dac07e6af19bd2d13ad35edddf2f59fc"
     else
-      url "https://github.com/monsterxx03/linko/releases/download/v0.6.0/linko-darwin-amd64"
-      sha256 "e4ece6476c7b1ac655104596c2bd8a5ff30093e557e683506a834f7128a59785"
+      url "https://github.com/monsterxx03/linko/releases/download/v0.7.0/linko-darwin-amd64"
+      sha256 "5212067ff1ca343c9ea4b00e7ad45f6db6fd1da1a5ee33fe2f7c7d1175cf69e3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arch == :arm64
-      url "https://github.com/monsterxx03/linko/releases/download/v0.6.0/linko-linux-arm64"
-      sha256 "1154c0847ddb896d6400fb4fa54b8782976538f6e94b816389274c8f805157e2"
+      url "https://github.com/monsterxx03/linko/releases/download/v0.7.0/linko-linux-arm64"
+      sha256 "0a0f5cd321c01784cadb91ace7c0f34a7fb7ef316a91a4ca5717c8dfd698ddad"
     else
-      url "https://github.com/monsterxx03/linko/releases/download/v0.6.0/linko-linux-amd64"
-      sha256 "4a71212d998ed12b326ae348e5d127779af86221199a4a78a1c72961efc74ec0"
+      url "https://github.com/monsterxx03/linko/releases/download/v0.7.0/linko-linux-amd64"
+      sha256 "f1e77e6c2790040a367c23810eb248f9c5aaaa2b60322c365ca7d80ea45575b5"
     end
   end
 
